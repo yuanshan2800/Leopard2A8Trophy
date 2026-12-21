@@ -17,6 +17,7 @@ Standalone Gunner, HEAT, PC! mod adding a Leopard 2A8 test vehicle built on the 
 - Roof AA MG weapon station: only the roof MG is automated, engaging enemy infantry (anti-tank/ATGM operators first) out to 2 km when line of sight is clear.
 - Stationary burst loading: five main-gun rounds at a fixed 5.2 s reload while stopped; the hull ready rack is exposed during that state and a hit that sets it on fire is very likely to cause a full vehicle cook-off.
 - Tuning: heavier chassis and side grip, softer suspension, 70 km/h normal limit with a temporary 84 km/h overdrive and engine overheat failure, DM53/DM73 rounds.
+- Main-gun smoke fix: post-shot Gunsmoke particles now leave from the A8 muzzle instead of the middle of the barrel.
 - Flexible details: spring-driven whip antennas and mud flaps.
 
 ## Installation
