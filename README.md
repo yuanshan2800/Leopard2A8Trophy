@@ -37,7 +37,7 @@ Bin/
         └── CitvAssets/
 ```
 
-Requirements: the matching GHPC build and MelonLoader 0.7.3+. No other mods are required. Do not load the older `Leopard2A8.dll` at the same time, because both mods install global Harmony patches and would conflict. The unit appears in the mission editor/custom missions as `Leopard 2A8 (Trophy Test)`; it does not replace the vanilla `LEO2A3`.
+Requirements: the matching GHPC build and MelonLoader 0.7.3+. No other mods are required. The unit appears in the mission editor/custom missions as `Leopard 2A8 (Trophy Test)`; it does not replace the vanilla `LEO2A3`.
 
 ## Known issues / test status
 
